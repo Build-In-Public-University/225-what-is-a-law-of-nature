@@ -1,0 +1,10 @@
+{
+  "atlas_index": 225,
+  "title": "What Is a Law of Nature?",
+  "category": "phil",
+  "source_url": "https://jonnymiller.co/terra-incognita",
+  "priority": "P0",
+  "priority_rationale": "Existing mechanism overlap; build an executable falsifier first.",
+  "status": "prospective",
+  "evidence_boundary": "No empirical claim. This repo is a scaffold until an executable mechanism, source ledger, and falsifier exist."
+}
